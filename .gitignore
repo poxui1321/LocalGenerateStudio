@@ -1,0 +1,50 @@
+# Local data, model weights and generated images
+/cache/
+/config/
+/data/
+/logs/
+/models/
+/outputs/
+*.safetensors
+*.ckpt
+*.gguf
+*.pth
+*.pt
+*.onnx
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Build and release artifacts
+/build/
+/dist/
+/release/
+*.exe
+*.dll
+*.pyd
+*.zip
+*.7z
+*.7z.[0-9][0-9][0-9]
+
+# Python environments, caches and IDE files
+/.venv*/
+/venv/
+/.runtime-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+Thumbs.db
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
